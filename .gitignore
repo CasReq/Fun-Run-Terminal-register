@@ -1,0 +1,26 @@
+# Visual Studio / VS Code user and build artifacts
+.vscode/
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+
+# MSVC artifacts
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.lastbuildstate
+
+# Executables and temporary files
+*.exe
+*.dll
+*.lib
+*.exp
+*.log
+*.tmp
